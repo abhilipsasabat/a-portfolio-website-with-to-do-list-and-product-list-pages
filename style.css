@@ -1,0 +1,24 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #ffecd2, #fcb69f);
+  padding: 30px;
+}
+
+h2 {
+  color: #4e342e;
+}
+
+select {
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+}
+
+#products p {
+  background: white;
+  padding: 12px;
+  border-radius: 8px;
+  margin-top: 10px;
+  font-weight: 500;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}

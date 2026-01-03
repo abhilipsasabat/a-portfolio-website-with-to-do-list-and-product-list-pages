@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Product List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h2>Products</h2>
+
+  <select onchange="filterProducts(this.value)">
+    <option value="all">All</option>
+    <option value="mobile">Mobile</option>
+    <option value="laptop">Laptop</option>
+  </select>
+
+  <div id="products"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
